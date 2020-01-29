@@ -22,13 +22,13 @@ List of projects
 
 ### Execution Trends
 
- > <img src="https://i.ibb.co/9g733MH/Screen-Shot-2020-01-29-at-12-56-38-PM.png" alt="Dashboard-trends" border="0">
+ > <img src="https://i.ibb.co/xjHBBnc/Dashboard-trends.png" alt="Dashboard-trends" border="0">
 
 ***
 
 # Historic Executions
 
- > <img src="https://i.ibb.co/cNWN7Wq/Execution-Historic.png" alt="Execution-Historic" border="0">
+ > <img src="https://i.ibb.co/9g733MH/Screen-Shot-2020-01-29-at-12-56-38-PM.png" alt="Execution-Historic" border="0">
 
 ***
 
