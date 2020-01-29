@@ -22,7 +22,7 @@ List of projects
 
 ### Execution Trends
 
- > <img src="https://i.ibb.co/xjHBBnc/Dashboard-trends.png" alt="Dashboard-trends" border="0">
+ > <img src="https://i.ibb.co/9g733MH/Screen-Shot-2020-01-29-at-12-56-38-PM.png" alt="Dashboard-trends" border="0">
 
 ***
 
@@ -34,7 +34,7 @@ List of projects
 
 # Search 
 
- > <img src="https://i.ibb.co/PZ3yGqB/Search-With-Name.png" alt="Search-With-Name" border="0">
+ > <img src="https://i.ibb.co/d6mckLc/Screen-Shot-2020-01-29-at-12-56-28-PM.png" alt="Search-With-Name" border="0">
 
 ---
 
