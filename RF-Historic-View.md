@@ -6,36 +6,43 @@ Following are screens of robotframework historics
 
 List of projects
 
- > <img src="https://i.ibb.co/fXPPDKG/List-Of-Projects.png" alt="List-Of-Projects" border="0">
+ > <img src="https://i.ibb.co/X4sWc5t/Home.png" alt="List-Of-Projects" border="0">
 
 ***
 
 # Dashboard
 
-### Execution Statisitcs
-
- > <img src="https://i.ibb.co/PDqQm4w/Dashboard-stats.png" alt="Dashboard-stats" border="0">
-
-### Execution Overview
-
- > <img src="https://i.ibb.co/18g3zLH/Dashboard-overview.png" alt="Dashboard-overview" border="0">
-
-### Execution Trends
-
- > <img src="https://i.ibb.co/xjHBBnc/Dashboard-trends.png" alt="Dashboard-trends" border="0">
+ > <img src="https://i.ibb.co/KX1bmXs/Dashboard1.png" alt="Dashboard-stats" border="0">
 
 ***
 
 # Historic Executions
 
- > <img src="https://i.ibb.co/9g733MH/Screen-Shot-2020-01-29-at-12-56-38-PM.png" alt="Execution-Historic" border="0">
+ > <img src="https://i.ibb.co/Sv1X1Lk/History.png" alt="Execution-Historic" border="0">
+
+***
+
+# Recent
+
+ > <img src="https://i.ibb.co/89FrvKb/Recent-Metrics.png" alt="Search-With-Name" border="0">
 
 ***
 
 # Search 
 
- > <img src="https://i.ibb.co/d6mckLc/Screen-Shot-2020-01-29-at-12-56-28-PM.png" alt="Search-With-Name" border="0">
+ > <img src="https://i.ibb.co/2WVS8q3/Search.png" alt="Search-With-Name" border="0">
 
+***
+
+# Flakiness
+
+ > <img src="https://i.ibb.co/vhLLtZY/Flakiness.png" alt="Search-With-Name" border="0">
+
+***
+
+# Compare
+
+ > <img src="https://i.ibb.co/X8ZVJ8H/Compare.png" alt="Search-With-Name" border="0">
 ---
 
 > Thanks for your time!
